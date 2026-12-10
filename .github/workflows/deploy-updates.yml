@@ -1,18 +1,41 @@
 name: Yangilanishni chiqarish (GitHub Pages)
+
 on:
   push:
     branches: [main]
-    paths: ['www/**']
+    paths:
+      - 'www/**'
+      - '.github/workflows/deploy-updates.yml'
   workflow_dispatch:
-permissions: { contents: read, pages: write, id-token: write }
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    environment: { name: github-pages, url: '${{ steps.d.outputs.page_url }}' }
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with: { path: www }
-      - id: d
+      - name: Kodni olish
+        uses: actions/checkout@v4
+
+      - name: GitHub Pages sozlash
+        uses: actions/configure-pages@v5
+
+      - name: Sayt fayllarini tayyorlash
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: www
+
+      - name: Saytni joylashtirish
+        id: deployment
         uses: actions/deploy-pages@v4
