@@ -1,0 +1,23 @@
+{
+ "version": "1.0.0",
+ "build": 1,
+ "notes": "Birinchi versiya",
+ "files": {
+  "ui.css": {
+   "sha256": "d4aed797d5dbedaf982e915e25b021554e4da874800366bf999a70af739b9479",
+   "size": 19098
+  },
+  "ui.html": {
+   "sha256": "df2631f9b4ea79a2873ebf8b560a0666c4c19202167f9524a6024411a40f0157",
+   "size": 6208
+  },
+  "game.js": {
+   "sha256": "c47b2689699edfb454a62fc51799baed68afdc0a57d593ea2b1e78ce943a6680",
+   "size": 125119
+  },
+  "assets.js": {
+   "sha256": "6c0996cc6b2a6c256bd124c8863e74525a0ddfcdf29e9557f7d5b19aa727c55d",
+   "size": 25861006
+  }
+ }
+}

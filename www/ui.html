@@ -1,0 +1,44 @@
+<div id="ballOwner"></div><div id="newFlow">
+ <h1 id="flowTitle">FLYBALL</h1><p class="sub" id="flowSub">O‘yin turini tanlang</p>
+ <div id="flowModes" class="flowBtns"><button class="primary" id="modeLiga">LALIGA</button><button class="primary" id="modeWorld">JAHON CHEMPIONATI</button></div>
+ <div id="flowTeams" style="display:none;width:100%;align-items:center;flex-direction:column">
+  <div class="pickHead"><button id="flowBack">← ORQAGA</button><b id="teamCount">JAMOANI TANLANG</b></div>
+  <input id="countrySearch" placeholder="Davlat nomini qidiring..." autocomplete="off" style="display:none">
+  <div id="teamGrid" class="teamGrid"></div>
+  <div class="bottomRow"><span id="selectedTeamLabel">Jamoa tanlanmagan</span><button class="primary" id="flowNext" disabled style="display:none">KEYINGISI →</button></div>
+ </div>
+ <div id="flowKits" style="display:none;width:100%;align-items:center;flex-direction:column">
+  <div class="pickHead"><button id="kitBack">← JAMOALARGA</button><b>FORMA RANGLARINI TANLANG</b></div>
+  <div class="kitArea">
+   <div class="kitPlayer"><div id="shirtA" class="kitFootballer facing-left" style="--kit:#ffffff" aria-label="1-jamoa futbolchisi"><span class="kitHead"></span><span class="kitBody"><i class="kitName">PLAYER</i><b>10</b></span><span class="kitArm left"></span><span class="kitArm right"></span><span class="kitLeg left"></span><span class="kitLeg right"></span></div><b id="kitNameA">1-JAMOA</b><button id="colorA">RANGNI O‘ZGARTIRISH</button><div id="paletteA" class="palette"></div></div>
+   <div class="kitPlayer"><div id="shirtB" class="kitFootballer facing-right" style="--kit:#183a8a" aria-label="2-jamoa futbolchisi"><span class="kitHead"></span><span class="kitBody"><i class="kitName">PLAYER</i><b>10</b></span><span class="kitArm left"></span><span class="kitArm right"></span><span class="kitLeg left"></span><span class="kitLeg right"></span></div><b id="kitNameB">2-JAMOA</b><button id="colorB">RANGNI O‘ZGARTIRISH</button><div id="paletteB" class="palette"></div></div>
+  </div>
+  <div class="bottomRow"><span>Har bir jamoaga alohida rang tanlang</span><button class="primary" id="flowStart">BOSHLASH ▶</button></div>
+ </div>
+ <div id="flowToast" class="toast">Bu rang faqat bitta jamoa uchun!</div>
+</div><div id="shLoad"><div>Yuklanmoqda</div><div class="shRing"><i></i><i></i><i></i><i></i><i></i></div></div>
+<div id="c"></div>
+<div id="hud"><div id="teamsLine"></div><div id="sc">0 : 0</div><div id="roundLine"></div><div id="tm">2:00</div></div><div id="cardNotice"><div id="cardFace">GG</div><div><div id="cardName">Player</div><div id="cardType">SARIQ KARTOCHKA</div></div><div id="cardIcon">🟨</div></div>
+<div id="flash"></div><div id="msg"></div><div id="hint"></div><div id="pw"><div id="pb"></div></div>
+<div id="tc"><div id="js"><i id="jk"></i></div><div id="bt"><button id="b0">Yugurish</button><button id="b3">Yuqoridan pas</button><button id="b4">Oldinga pas</button><button id="b2">Pas</button><button id="b1">Zarba</button></div></div>
+<div id="menu"><div class="card"><h1 id="ttl">FLYBALL</h1><div id="res"></div>
+<div id="setup">
+<p>Jamoa:</p>
+<div><button data-n="2">2 : 2</button><button data-n="3" class="on">3 : 3</button><button data-n="5">5 : 5</button><button data-n="11">11 : 11</button></div>
+<p>Turnir:</p><div id="tournament"><select id="teamPick"><option>Real Madrid</option><option>Barcelona</option><option>Manchester City</option><option>Manchester United</option><option>Liverpool</option><option>Arsenal</option><option>Chelsea</option><option>Bayern Munich</option><option>Borussia Dortmund</option><option>Paris Saint-Germain</option><option>Juventus</option><option>Inter</option><option>AC Milan</option><option>Napoli</option><option>Atletico Madrid</option></select><button id="tourBtn">Turnir: O‘chiq</button></div>
+<p>Qiyinlik:</p>
+<div><button data-s="3.6">Oson</button><button data-s="5.6" class="on">Oddiy</button><button data-s="7.4">Qiyin</button></div>
+<button id="go2">O‘ynash</button></div>
+<button id="go">Boshlash</button><button id="settingsMain">Sozlamalar</button><button id="exitBtn">Chiqish</button></div></div>
+<div id="intro"><div class="inner"><h1>FLYBALL</h1><p id="introSub">JAMOALAR TUNNELDAN CHIQMOQDA</p><p>Futbolchilar maydonga chiqmoqda, madhiyadan so‘ng o‘z joylarini egallaydi.</p><p class="skip">O‘tkazish: SPACE yoki ekranga teging</p></div></div><div id="halfScene"><div class="inner"><h1>1-TAYM YAKUNLANDI</h1><p>Futbolchilar tunnel tomon yurishmoqda. O‘tkazish: SPACE yoki ekranga teging.</p><p>Davom etish uchun <b>SPACE</b> yoki ekranga teging</p></div></div><div id="settings"><div class="inner"><h2>SOZLAMALAR</h2><div class="settingRow"><strong>Ovoz</strong><button id="soundToggle">Yoqilgan</button></div><div class="settingRow"><strong>Kamera yaqinligi</strong><div><button id="zoomDown">◀</button> <b id="zoomValue">0%</b> <button id="zoomUp">▶</button></div></div><div class="settingRow"><strong>Boshqaruv joylashuvi</strong><button id="layoutToggle">Almashtirish</button></div><button id="settingsClose">Yopish</button></div></div><div id="exitConfirm"><div class="card"><h2>Chindan ham chiqishni istaysizmi?</h2><button id="exitYes">Ha</button><button id="exitNo">Yo‘q</button></div></div>
+<div id="pm"><div class="card"><h1 id="pt">Pauza</h1><div id="res2" style="font-size:36px;font-weight:800"></div><button id="rs1">Davom etish</button><button id="rs2">Boshidan</button><button id="settingsPause">Sozlamalar</button><button id="rs3">Uyga</button></div></div>
+<button id="pz">II</button>
+<div id="rot">📱↻<br>Telefonni gorizontal (yonga) buring</div>
+<style>
+/* Tozalash: bo'sh xabar qutisi ko'rinmasin, forma menyusi 3D futbolchilar bilan */
+#msg:empty{display:none!important}
+#newFlow.kitStage{background:linear-gradient(180deg,rgba(4,10,22,.62),rgba(4,10,22,.12) 38%,rgba(4,10,22,.78))}
+#newFlow.kitStage .kitFootballer{visibility:hidden;transform:none!important;height:clamp(230px,46vh,400px);width:clamp(130px,20vw,210px)}
+#newFlow.kitStage .kitFootballer *{visibility:hidden}
+@media(max-width:600px){#newFlow.kitStage .kitFootballer{height:clamp(190px,40vh,280px);width:clamp(100px,26vw,150px)}}
+</style>
