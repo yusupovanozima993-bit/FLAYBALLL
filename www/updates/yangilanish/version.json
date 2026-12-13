@@ -1,0 +1,23 @@
+{
+ "version": "1.1.0",
+ "build": 2,
+ "notes": "Tezroq o‘yin, takroriy efir, yangi boshlanish, tribuna tuzatildi",
+ "files": {
+  "ui.css": {
+   "sha256": "018cb4087604689645f9885b42842c048bb647fd59ee3f4a61c9013d7c197d07",
+   "size": 21261
+  },
+  "ui.html": {
+   "sha256": "cb8b9b461d27da536db98895642022c11cf778776127e6cc8f39aa99f9452f8b",
+   "size": 6401
+  },
+  "game.js": {
+   "sha256": "18db91336abd0aac4bd718705486a2e1e80e521920ddbba32e81bade15b91c20",
+   "size": 141503
+  },
+  "assets.js": {
+   "sha256": "140dcba1594e81513dcfed0fc98fdc0f4b41998b2721a5dccb592a2be88aad20",
+   "size": 24504655
+  }
+ }
+}
