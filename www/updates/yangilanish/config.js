@@ -1,2 +1,2 @@
 // Yangilanishlar manzili.
-window.FLY_CFG={updateUrl:"https://flyball-game.netlify.app/version.json"};
+window.FLY_CFG={updateUrl:"https://yusupovanozima993-bit.github.io/FLAYBALLL/www/updates/yangilanish/version.json"};
